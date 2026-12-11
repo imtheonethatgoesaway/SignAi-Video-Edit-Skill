@@ -1,0 +1,3 @@
+# Keep personal episode footage/projects out of git when sharing the studio template
+episodes/*
+!episodes/_index.md
